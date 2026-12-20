@@ -114,7 +114,7 @@
 		</div>
 		<div class="transport">
 			<h2>Расчет стоимости доставки из Эквадора, Колумбии или Кении цветка с FLEX</h2>
-			<p>Тариф 3,6$ за кг</p>
+			<p>Тариф 3,75$ за кг</p>
 			<div>
 				<h3>Введите объемный вес в кг</h3>
 				<input type="number" min="1" max="10000000" step="1" id="input3" name="name" required size="6">
@@ -126,7 +126,7 @@
 
 		<div class="transport">
 			<h2>Расчет стоимости доставки цветка из Голландии</h2>
-			<h3>Тариф 2050$ за паллет</h3>
+			<h3>Тариф 2150$ за паллет</h3>
 
 			<div id="nlFirst">
 				<div class="rotate">
@@ -356,10 +356,10 @@
 				return fourPr;
 			}
 
-			// Импорт Воронеж: 3.60 $/кг
-			function ecuadorUsd(kg) { return kg * 3.6; }
+			// Импорт Воронеж: 3.75 $/кг
+			function ecuadorUsd(kg) { return kg * 3.75; }
 
-			// Голландия: по каждой коробке 2000 / вмещается_на_паллет * кол-во
+			// Голландия: по каждой коробке 2150 / вмещается_на_паллет * кол-во
 			function nlTotal() {
 				let sum = 0;
 				nlBoxes.forEach(box => {
@@ -369,7 +369,7 @@
 					const qty = Number(qtyInput?.value);
 					const perPallet = Number(perPalletText);
 					if (qty > 0 && Number.isFinite(perPallet) && perPallet > 0) {
-						const v = 2050 / perPallet * qty; out6.textContent = v.toFixed(2);
+						const v = 2150 / perPallet * qty; out6.textContent = v.toFixed(2);
 						sum += v;
 					} else {
 						out6.textContent = '';
